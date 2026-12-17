@@ -1,0 +1,1 @@
+document.querySelector('.menu-toggle')?.addEventListener('click',()=>{const n=document.querySelector('.nav');const b=document.querySelector('.menu-toggle');const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));});document.querySelector('#year')&&(document.querySelector('#year').textContent=new Date().getFullYear());
